@@ -59,3 +59,10 @@ with current web and accessibility standards.
 
 Digital services must be built using modern, open, and widely adopted internet
 standards and protocols.
+
+## 11. Use Open Standards
+
+Digital services must adopt open standards, as listed in the
+[NHS Wales Standards Register](../../standards/nhs-wales/register.md), unless
+a clear exception is justified. Open standards support interoperability,
+reuse, and avoid vendor lock-in.

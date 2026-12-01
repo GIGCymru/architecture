@@ -21,6 +21,9 @@ rationale, implications, and more detailed domain-specific principles.
 
 * [Integration Principles](integration-principles.md) - **⚠️ DRAFT – FOR REVIEW** - Working principles developed through the NTA Integration Platform deep dive.
 
+* [Standards](../../standards/nhs-wales/index.md) - The standards that support
+  these principles, including the register of approved standards.
+
 ## Contributing
 
 Proposed changes to the national principles should be raised with the NHS

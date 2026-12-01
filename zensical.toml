@@ -38,6 +38,14 @@ nav = [
       {"User Centred Design" = "principles/dhcw/user-centred-design.md"},
     ]},
   ]},
+  {"Standards" = [
+    {"NHS Wales" = [
+      {"Introduction" = "standards/nhs-wales/index.md"},
+      {"Register of Standards" = "standards/nhs-wales/register.md"},
+      {"Open Standards Principles" = "standards/nhs-wales/open-standards-principles.md"},
+      {"Requirements for Adopting a Standard" = "standards/nhs-wales/adoption-requirements.md"},
+    ]},
+  ]},
   {"Design Authority" = [
     {"NHS Wales" = [
       {"Introduction" = "design-authority/nhs-wales/index.md"},

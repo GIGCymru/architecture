@@ -107,6 +107,12 @@ files = [
   "doc/principles/nhs-wales/architecture-principles.md",
   "doc/principles/nhs-wales/index.md",
   "doc/principles/nhs-wales/integration-principles.md",
+
+  # Standards
+  "doc/standards/nhs-wales/adoption-requirements.md",
+  "doc/standards/nhs-wales/index.md",
+  "doc/standards/nhs-wales/open-standards-principles.md",
+  "doc/standards/nhs-wales/register.md",
   "doc/stylesheets/extra.css",
   "includes/abbreviations.md",
   "justfile",
